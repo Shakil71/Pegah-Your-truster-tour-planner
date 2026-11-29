@@ -4,6 +4,28 @@ All notable changes to this project. Format based on Keep a Changelog.
 
 ## [Unreleased]
 
+### Changed — Offer page redesign (2026-11-29)
+
+- Offer pages (`/offers/[slug]`) rebuilt as a booking-style page: photo-led
+  banner with destination/duration chips, saving badge, "Book this offer",
+  "See itinerary" and Share; key-fact tiles; a sticky in-page section bar
+  that highlights the section being read; a phone bottom bar with price and
+  "Book now"; "More offers" at the end; Open Graph tags and Product
+  structured data (price from the API, never from the free text).
+- The details parser (`lib/offer-details.ts`) now understands tour-style
+  imports: label/value fact blocks ("City" / "Cox's bazar"), bare headings
+  ("Overview", "Itinerary", "Additional Information"), itinerary stops shown
+  as a numbered timeline with their times, and inline "- a - b - c" bullets.
+  Cancellation rules are also shown as a refund ladder (full / 50% / none)
+  beside the original wording.
+- Left out instead of shown: template placeholders ("ANY", "NAY",
+  "Check point one"), legacy price/date/image fields (price and validity
+  come from the console), phone numbers that cannot be dialled, and
+  day/night counts that contradict an hours-long duration. Advice written
+  under an "Inclusion" heading is shown as "Good to know", not as included.
+- Offer cards are a shared component (`components/shop/offer-card.tsx`).
+- No API, contract, database or permission changes.
+
 ### Added — Password reset for staff and partners (2026-11-17)
 
 - Staff can use "Forgot your password?" on the console sign-in

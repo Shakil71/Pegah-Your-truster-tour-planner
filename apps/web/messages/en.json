@@ -683,7 +683,17 @@
       "meals": "Meals",
       "transport": "Transport",
       "insurance": "Insurance",
-      "included": "Included"
+      "included": "Included",
+      "city": "Destination",
+      "stay": "Stay",
+      "group": "Group size",
+      "upTo": "{count, plural, one {Up to # person} other {Up to # people}}",
+      "minimum": "Minimum",
+      "adults": "{count, plural, one {# adult} other {# adults}}",
+      "bookAhead": "Book ahead",
+      "daysBefore": "{count, plural, one {# day before} other {# days before}}",
+      "timing": "Timing",
+      "cancellation": "Cancellation"
     },
     "sections": {
       "included": "What's included",
@@ -691,7 +701,10 @@
       "requirements": "What you need",
       "policy": "Payment and cancellation",
       "contact": "Our offices",
-      "about": "About this package"
+      "about": "About this package",
+      "overview": "Overview",
+      "itinerary": "Itinerary",
+      "notes": "Good to know"
     },
     "steps": {
       "order": "Place your order — nothing is charged yet.",
@@ -702,7 +715,35 @@
     "questionsHint": "Talk to a travel planner before you order.",
     "askOnWhatsApp": "Ask on WhatsApp",
     "callUs": "Call {phone}",
-    "askMessage": "Hello Pegah, I'd like to know more about the \"{offer}\" package."
+    "askMessage": "Hello Pegah, I'd like to know more about the \"{offer}\" package.",
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "save": "Save {percent}%",
+    "bookNow": "Book this offer",
+    "bookShort": "Book now",
+    "seeItinerary": "See itinerary",
+    "share": "Share",
+    "copied": "Link copied",
+    "more": "More offers",
+    "seeAll": "See all offers",
+    "nav": {
+      "label": "On this page",
+      "book": "Book"
+    },
+    "itinerary": {
+      "stops": "{count, plural, =0 {} one {# stop} other {# stops}}"
+    },
+    "tiers": {
+      "title": "Refund if you cancel",
+      "hours": "{count, plural, one {# hour} other {# hours}}",
+      "days": "{count, plural, one {# day} other {# days}}",
+      "orMore": "{time} or more before the start",
+      "between": "{from} to {to} before the start",
+      "under": "Less than {time} before the start",
+      "full": "Full refund",
+      "none": "No refund",
+      "part": "{percent}% refund"
+    }
   },
   "giftCards": {
     "title": "Gift cards",

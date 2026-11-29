@@ -1,6 +1,6 @@
 # Feature Matrix
 
-_Last updated: 2026-11-04_
+_Last updated: 2026-11-29_
 
 Statuses: NOT_STARTED · PLANNED · IN_PROGRESS · BLOCKED · TESTING · COMPLETE.
 A feature is COMPLETE only when implementation, relevant tests and
@@ -30,7 +30,7 @@ documentation are all complete.
 | Promotions and coupons                   | TESTING (checkout field, admin CRUD)                             | TESTING (rules, limits under lock)                    | TESTING (promotions + CHECK)                          | TESTING (integration + unit)            | IN_PROGRESS | TESTING                                     |
 | Reports                                  | TESTING (sales report, CSV download)                             | TESTING (sales + CSV endpoints)                       | —                                                     | TESTING (integration)                   | IN_PROGRESS | TESTING                                     |
 | Content pages                            | TESTING (admin editor, public pages)                             | TESTING (admin + public endpoints)                    | TESTING (content_pages)                               | TESTING (integration)                   | IN_PROGRESS | TESTING                                     |
-| Offers and ads                           | TESTING (offers pages, ad banners, console CRUD)                 | TESTING (public + admin endpoints, stock reservation) | TESTING (offers, ads + CHECK)                         | TESTING (integration + e2e)             | IN_PROGRESS | TESTING                                     |
+| Offers and ads                           | TESTING (offers pages incl. 2026-11-29 redesign, ads, console)   | TESTING (public + admin endpoints, stock reservation) | TESTING (offers, ads + CHECK)                         | TESTING (integration + e2e)             | IN_PROGRESS | TESTING                                     |
 | Orders and gift cards                    | TESTING (checkout, My orders, console orders/gift cards/designs) | TESTING (orders, payments, ledger, sealed codes)      | TESTING (orders, gift_cards, gift_card_txns, designs) | TESTING (integration + e2e)             | IN_PROGRESS | TESTING (checkout, card refunds; 0034/0037) |
 | Light and dark theme                     | TESTING (toggle on web, partner, console)                        | —                                                     | —                                                     | TESTING (e2e axe in dark mode)          | IN_PROGRESS | TESTING                                     |
 | Old website import                       | TESTING (console archive page)                                   | TESTING (importer, verifier, legacy login)            | TESTING (galleries, amenities, archive)               | TESTING (integration + unit)            | IN_PROGRESS | TESTING (server run pending)                |

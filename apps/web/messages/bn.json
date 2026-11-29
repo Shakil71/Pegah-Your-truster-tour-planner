@@ -683,7 +683,17 @@
       "meals": "খাবার",
       "transport": "যাতায়াত",
       "insurance": "বীমা",
-      "included": "অন্তর্ভুক্ত"
+      "included": "অন্তর্ভুক্ত",
+      "city": "গন্তব্য",
+      "stay": "থাকা",
+      "group": "দলের আকার",
+      "upTo": "{count, plural, other {সর্বোচ্চ # জন}}",
+      "minimum": "সর্বনিম্ন",
+      "adults": "{count, plural, other {# জন প্রাপ্তবয়স্ক}}",
+      "bookAhead": "আগে বুক করুন",
+      "daysBefore": "{count, plural, other {# দিন আগে}}",
+      "timing": "সময়",
+      "cancellation": "বাতিল"
     },
     "sections": {
       "included": "যা যা অন্তর্ভুক্ত",
@@ -691,7 +701,10 @@
       "requirements": "যা যা লাগবে",
       "policy": "পেমেন্ট ও বাতিলের নিয়ম",
       "contact": "আমাদের অফিস",
-      "about": "প্যাকেজ সম্পর্কে"
+      "about": "প্যাকেজ সম্পর্কে",
+      "overview": "সংক্ষেপে",
+      "itinerary": "ভ্রমণসূচি",
+      "notes": "জেনে রাখুন"
     },
     "steps": {
       "order": "অর্ডার দিন — এখনই কোনো টাকা কাটা হবে না।",
@@ -702,7 +715,35 @@
     "questionsHint": "অর্ডারের আগে একজন ট্রাভেল প্ল্যানারের সাথে কথা বলুন।",
     "askOnWhatsApp": "WhatsApp-এ জিজ্ঞেস করুন",
     "callUs": "কল করুন {phone}",
-    "askMessage": "হ্যালো Pegah, \"{offer}\" প্যাকেজটি সম্পর্কে আরও জানতে চাই।"
+    "askMessage": "হ্যালো Pegah, \"{offer}\" প্যাকেজটি সম্পর্কে আরও জানতে চাই।",
+    "breadcrumb": "অবস্থান",
+    "home": "হোম",
+    "save": "{percent}% সাশ্রয়",
+    "bookNow": "অফারটি বুক করুন",
+    "bookShort": "বুক করুন",
+    "seeItinerary": "ভ্রমণসূচি দেখুন",
+    "share": "শেয়ার",
+    "copied": "লিংক কপি হয়েছে",
+    "more": "আরও অফার",
+    "seeAll": "সব অফার দেখুন",
+    "nav": {
+      "label": "এই পাতায়",
+      "book": "বুকিং"
+    },
+    "itinerary": {
+      "stops": "{count, plural, =0 {} other {#টি স্থান}}"
+    },
+    "tiers": {
+      "title": "বাতিল করলে ফেরত",
+      "hours": "{count, plural, other {# ঘণ্টা}}",
+      "days": "{count, plural, other {# দিন}}",
+      "orMore": "শুরুর {time} বা তার বেশি আগে",
+      "between": "শুরুর {from} থেকে {to} আগে",
+      "under": "শুরুর {time}-এর কম আগে",
+      "full": "পুরো টাকা ফেরত",
+      "none": "কোনো ফেরত নেই",
+      "part": "{percent}% ফেরত"
+    }
   },
   "giftCards": {
     "title": "গিফট কার্ড",
